@@ -21,3 +21,6 @@ The classic health point system. Lose all health points and the character dies. 
 
 ### Ghost Shield
 When an attack or projectile is dodged, the character gains 1% of his maximum health as a shield. Provided the attack would have dealt more than 1% of the character's maximum life as damage. This shield does not diappear and has no upper limit. When an attack hits, the attack's damage is first subtracted from the shield. Suggested for characters with high dodge chance and medium to high health pool.
+
+## Respeccing
+Respeccing can be done in the game with an item called "Essence of New Life".
