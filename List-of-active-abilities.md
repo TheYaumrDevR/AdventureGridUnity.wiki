@@ -1,7 +1,7 @@
 **Note**
 
 Numbers in {} do not roll on every attack but are fixed and roll once when the skill drops as an essence.
-
+| | |
 | --- | --- |
 | **Ability Name**: | Power Strike |
 | **Type**: | Base Ability |
