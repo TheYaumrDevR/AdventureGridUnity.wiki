@@ -42,7 +42,7 @@ Numbers in {} do not roll on every attack but are fixed and roll once when the s
 | **Description**: | Modifies a melee ability to swing the weapon in an arc instead. Deals damage to all enemies standing in the arc's cone. |
 | **Required Weapon Classes**: | Swords |
 | **Can Modify** | Power Strike |
-| **Effects**: | Adds an arc shaped area of effect to certain melee hit abilities. Damage of modified abilities is increased by {0.9 to 1.1} |
+| **Effects**: | Adds an arc shaped area of effect to certain melee hit abilities. Damage of modified abilities is increased by {0.9 to 1.2} |
 
 | | |
 | --- | --- |
@@ -51,4 +51,13 @@ Numbers in {} do not roll on every attack but are fixed and roll once when the s
 | **Description**: | Modifies a melee ability to add a spherical area of effect at the point of impact, dealing damage to all enemies inside. |
 | **Required Weapon Classes**: | Maces, Axes |
 | **Can Modify** | Power Strike |
-| **Effects**: | Adds an sphere shaped area of effect to certain melee hit abilities. Damage of modified abilities is increased by {0.9 to 1.1} |
+| **Effects**: | Adds a sphere shaped area of effect to certain melee hit abilities. Damage of modified abilities is increased by {0.9 to 1.25} |
+
+| | |
+| --- | --- |
+| **Ability Name**: | Projectile Fan Modifier |
+| **Type**: | Ability Modifier |
+| **Description**: | Modifies a projectile ability to fire multiple projectiles in a fan. |
+| **Required Weapon Classes**: | Bows, Wands, Wizard Staffs |
+| **Can Modify** | Power Shot, Magic Bolt |
+| **Effects**: | Fires {3 to 13} projectile in a fan in front of the user. One projectile can only hit one enemy. Damage of modified abilities is increased by {0.85 to 1.1} |
