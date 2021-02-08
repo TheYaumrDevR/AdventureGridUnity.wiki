@@ -41,5 +41,14 @@ Numbers in {} do not roll on every attack but are fixed and roll once when the s
 | **Type**: | Ability Modifier |
 | **Description**: | Modifies a melee ability to swing the weapon in an arc instead. Deals damage to all enemies standing in the arc's cone. |
 | **Required Weapon Classes**: | Swords |
-| **Can Support** | Power Strike |
-| **Effects**: | Adds an arc shaped area of effect to certain melee hit abilities. |
+| **Can Modify** | Power Strike |
+| **Effects**: | Adds an arc shaped area of effect to certain melee hit abilities. Damage of modified abilities is increased by {0.9 to 1.1} |
+
+| | |
+| --- | --- |
+| **Ability Name**: | Melee Splash Modifier |
+| **Type**: | Ability Modifier |
+| **Description**: | Modifies a melee ability to add a spherical area of effect at the point of impact, dealing damage to all enemies inside. |
+| **Required Weapon Classes**: | Maces, Axes |
+| **Can Modify** | Power Strike |
+| **Effects**: | Adds an sphere shaped area of effect to certain melee hit abilities. Damage of modified abilities is increased by {0.9 to 1.1} |
