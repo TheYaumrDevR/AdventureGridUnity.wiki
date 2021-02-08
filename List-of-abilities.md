@@ -2,6 +2,8 @@
 
 Numbers in {} do not roll on every attack but are fixed and roll once when the skill drops as an essence.
 
+### Active
+
 | | |
 | --- | --- |
 | **Ability Name**: | Power Strike |
@@ -30,3 +32,5 @@ Numbers in {} do not roll on every attack but are fixed and roll once when the s
 | **Projectile Speed**: | 10 Blocks / 300ms |
 | **Required Weapon Classes**: | Wands, Wizard Staffs |
 | **Effects**: | Deal magical damage based on magical damage times {1.35 to 2.35}. |
+
+### Ability Modifiers
