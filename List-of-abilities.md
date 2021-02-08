@@ -34,3 +34,12 @@ Numbers in {} do not roll on every attack but are fixed and roll once when the s
 | **Effects**: | Deal magical damage based on magical damage times {1.35 to 2.35}. |
 
 ### Ability Modifiers
+
+| | |
+| --- | --- |
+| **Ability Name**: | Swing Modifier |
+| **Type**: | Ability Modifier |
+| **Description**: | Modifies a melee ability to swing the weapon in an arc instead. Deals damage to all enemies standing in the arc's cone. |
+| **Required Weapon Classes**: | Swords |
+| **Can Support** | Power Strike |
+| **Effects**: | Adds an arc shaped area of effect to certain melee hit abilities. |
