@@ -61,3 +61,12 @@ Numbers in {} do not roll on every attack but are fixed and roll once when the s
 | **Required Weapon Classes**: | Bows, Wands, Wizard Staffs |
 | **Can Modify** | Power Shot, Magic Bolt |
 | **Effects**: | Fires {3 to 13} projectile in a fan in front of the user. One projectile can only hit one enemy. Damage of modified abilities is increased by {0.85 to 1.1} |
+
+| | |
+| --- | --- |
+| **Ability Name**: | Projectile Drill Modifier |
+| **Type**: | Ability Modifier |
+| **Description**: | Modifies a projectile ability to pierce enemies until it reaches max range. |
+| **Required Weapon Classes**: | Crossbows |
+| **Can Modify** | Power Shot |
+| **Effects**: | Fires a projectile in a line which pierces and deals damage to all enemies hit until it reaches max range. Damage of modified abilities is increased by {0.9 to 1.25} |
