@@ -13,6 +13,8 @@
 | | 5% increased critical strike damage with melee weapon skills | 25 str per 3 stages | 12 |
 | Iron Skin | 6% increased maximum life, 6% increased armour, 3% reduced damage taken from all sources | 40 str per 1 stage | 3 |
 | Rolling Juggernaut | 1% increased movement speed per 100 armour, 1% increased jump height per 100 armour, +40 maximum life | 40 str per 1 stage | 3 |
+| Overswing | Every 15th attack with a melee weapon deals 20% more damage, but causes 10% more damage taken for 3 seconds | 50 str per 1 stage | 1 |
+| Defense Adaption| Every 10 physical damage hits reduce physical damage taken from hits by 15% for 3 seconds. But increase damage taken from non-physical hits by 10% for 3 seconds. Every 10 non-physical damage hits reduce non-physical damage taken from hits by 15% for 3 seconds. But increase damage taken from physical hits by 10% for 3 seconds. These buffs can overlap | 50 str per 1 stage | 1 |
 
 ## Dexterity Sector
 
