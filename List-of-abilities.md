@@ -70,3 +70,12 @@ Numbers in {} do not roll on every attack but are fixed and roll once when the s
 | **Required Weapon Classes**: | Crossbows |
 | **Can Modify** | Power Shot |
 | **Effects**: | Fires a projectile in a line which pierces and deals damage to all enemies hit until it reaches max range. Damage of modified abilities is increased by {0.9 to 1.25} |
+
+| | |
+| --- | --- |
+| **Ability Name**: | Melee Blind Modifier |
+| **Type**: | Ability Modifier |
+| **Description**: | Modifies a melee ability to give it a chance to blind enemies on hit. Blinded enemies move in random directions and attack in random directions. |
+| **Required Weapon Classes**: | Swords, Axes, Maces |
+| **Can Modify** | Power Strike |
+| **Effects**: | Modified ability can blind enemies on hit. Blind chance: {20 to 40}%. Blind duration {2 to 4}s |
