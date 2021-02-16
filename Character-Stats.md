@@ -48,3 +48,5 @@
 ## Explanatory Notes
 
 * Stability causes the minimum damage value to move towards the maximum one. For example if some damage value is 100 - 150, 50% stability modifies this to 125 - 150
+* Armour caps at 1000 at which point physical damage is reduced by 90%
+* If armour reaches above 111 (10% damage reduction), it reduces movement speed and jump height linearily until it reaches 60% reduction at 1000 armour
