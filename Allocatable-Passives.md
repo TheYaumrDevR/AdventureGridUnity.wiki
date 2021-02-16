@@ -19,3 +19,9 @@
 ## Dexterity Sector
 
 ## Intelligence Sector
+
+## Neutral Sector
+
+| Node Name | Node | Requirements | Limit |
+| --- | --- | --- | --- |
+| Nimble Warrior | Cannot wear more than 56 armour. Movement speed, Jump Height, Attack and Cast Speeds and Chance to Dodge is increased by 50% | 50 str, or dex, or int | 1 |
