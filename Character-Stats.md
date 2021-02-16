@@ -17,8 +17,9 @@
 * Melee Critical Strike Damage Multiplier
 * Melee Physical Damage Multiplier
 * Melee Attack Speed Multiplier
-* Melee Physical Damage
+* Melee Physical Damage (e.g. 100-150)
 * Additional Melee Strike Range
+* Melee Physical Damage Stability (from 0% to 100%) 
 
 ## Ranged Non-Magic
 
@@ -26,8 +27,9 @@
 * Ranged Weapons Critical Strike Damage Multiplier
 * Ranged Weapons Physical Damage Multiplier
 * Ranged Weapons Attack Speed Multiplier
-* Ranged Weapons Physical Damage
+* Ranged Weapons Physical Damage (e.g. 100-150)
 * Additional Ranged Weapons Range
+* Ranged Weapons Damage Stability (from 0% to 100%) 
 
 ## Spells
 
@@ -35,8 +37,9 @@
 * Spell Critical Strike Damage Multiplier
 * Spell Magic Damage Multiplier
 * Spell Cast Speed Multiplier
-* Spell Magic Damage
+* Spell Magic Damage (e.g. 100-150)
 * Additional Spell Range
+* Spell Damage Stability (from 0% to 100%) 
 
 ## Projectiles
 
