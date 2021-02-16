@@ -79,3 +79,12 @@ Numbers in {} do not roll on every attack but are fixed and roll once when the s
 | **Required Weapon Classes**: | Swords, Axes, Maces |
 | **Can Modify** | Power Strike |
 | **Effects**: | Modified ability can blind enemies on hit. Blind chance: {20 to 40}%. Blind duration {2 to 4}s |
+
+| | |
+| --- | --- |
+| **Ability Name**: | Non-Melee Blind Modifier |
+| **Type**: | Ability Modifier |
+| **Description**: | Modifies a non-melee ability to give it a chance to blind enemies on hit. Blinded enemies move in random directions and attack in random directions. |
+| **Required Weapon Classes**: | Wands, Wizard Staffs, Bows, Crossbows |
+| **Can Modify** | Power Shot, Magic Bolt |
+| **Effects**: | Modified ability can blind enemies on hit. Blind chance: {10 to 20}%. Blind duration {1 to 2.5}s |
