@@ -17,7 +17,7 @@
 * Melee Critical Strike Damage Multiplier
 * Melee Physical Damage Multiplier
 * Melee Attack Speed Multiplier
-* Melee Physical Damage (e.g. 100-150)
+* Melee Physical Damage (e.g. 100 - 150)
 * Additional Melee Strike Range
 * Melee Physical Damage Stability (from 0% to 100%) 
 
@@ -27,7 +27,7 @@
 * Ranged Weapons Critical Strike Damage Multiplier
 * Ranged Weapons Physical Damage Multiplier
 * Ranged Weapons Attack Speed Multiplier
-* Ranged Weapons Physical Damage (e.g. 100-150)
+* Ranged Weapons Physical Damage (e.g. 100 - 150)
 * Additional Ranged Weapons Range
 * Ranged Weapons Damage Stability (from 0% to 100%) 
 
@@ -37,10 +37,14 @@
 * Spell Critical Strike Damage Multiplier
 * Spell Magic Damage Multiplier
 * Spell Cast Speed Multiplier
-* Spell Magic Damage (e.g. 100-150)
+* Spell Magic Damage (e.g. 100 - 150)
 * Additional Spell Range
 * Spell Damage Stability (from 0% to 100%) 
 
 ## Projectiles
 
 * Projectile Flight Speed Multiplier
+
+## Explanatory Notes
+
+* Stability causes the minimum damage value to move towards the maximum one. For example if some damage value is 100 - 150, 50% stability modifies this to 125 - 150
