@@ -10,7 +10,8 @@
 * Melee Physical Damage Multiplier
 * Melee Attack Speed Multiplier
 * Melee Physical Damage
-* Added Global Damage Reduction
+* Additional Melee Strike Range
+* Additional Global Damage Reduction
 * Movement Speed
 * Jump Height
 
