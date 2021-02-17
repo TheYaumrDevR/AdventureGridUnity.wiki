@@ -11,6 +11,7 @@ Critical strikes with this weapon can apply bleeding debuff. With {duration}seco
 * Increases melee critical strike damage by {factor}
 * Adds {range} to melee strike range
 * Adds {min} to {max} to melee physical damage
+* Hits with this weapon are lucky regarding critical strikes
 
 ### TODO
 Redesign talent tree to tie it to crafting. Nodes like adds [x]weight to the strike range craft chance. Or unlock higher tiers of the craft. Or increase the chance to hit higher tier crafts of a certain craft. "Essence of Balanced Might" can be used to attempt to add a unique effect to the unique effect slot of an item. These can contain special passives like "Overswing".
