@@ -36,6 +36,22 @@ Critical strikes with this weapon can apply a hooked debuff. With {duration}seco
 * Hits with this weapon are lucky regarding critical strikes
 * Using at least two abilities in succession while not moving in between will grant a buff which will cause the next critical strike to deal {factor} more damage
 
+## Maces
+
+### Possible Dynamic Stats
+
+* Adds {factor} to melee attack speed multiplier
+* Hits with this weapon have a {percentage}% chance to ignore {percentage}% of enemy armour.
+* Hits with this weapon have a {percentage}% chance to ignore {percentage}% of enemy armour. 
+Critical strikes with this weapon have a {percentage}% chance to ignore {percentage}% of enemy armour
+* Adds {factor} to melee physical damage multiplier
+* Increases melee critical strike chance by {factor}
+* Increases melee critical strike damage by {factor}
+* Adds {range} to melee strike range
+* Adds {min} to {max} to melee physical damage
+* Hits with this weapon are lucky regarding critical strikes
+* Using at least two abilities in succession while not moving in between will grant a buff which will cause the next critical strike to deal {factor} more damage
+
 ### Possible Unique Stats
 
 * Overswing
