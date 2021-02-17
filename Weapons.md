@@ -20,5 +20,26 @@ Critical strikes with this weapon can apply bleeding debuff. With {duration}seco
 * Overswing
 * Wide swings (Multiplies the attack range with {2 to 3}. Cannot hit enemies at the weapon's original attack range)
 
+## Axes
+
+### Possible Dynamic Stats
+
+* Adds {factor} to melee attack speed multiplier
+* Hits with this weapon can apply a hooked debuff. With {duration}seconds duration. Decreases enemy melee attack speed, ranged attack speed, cast speed, {movement speed} by {factor}
+* Hits with this weapon can apply a hooked debuff. With {duration}seconds duration. Decreases enemy melee attack speed, ranged attack speed, cast speed, {movement speed} by {factor}. 
+Critical strikes with this weapon can apply a hooked debuff. With {duration}seconds duration. Decreases enemy melee attack speed, ranged attack speed, cast speed, {movement speed} by {factor}.
+* Adds {factor} to melee physical damage multiplier
+* Increases melee critical strike chance by {factor}
+* Increases melee critical strike damage by {factor}
+* Adds {range} to melee strike range
+* Adds {min} to {max} to melee physical damage
+* Hits with this weapon are lucky regarding critical strikes
+* Using at least two abilities in succession while not moving in between will grant a buff which will cause the next critical strike to deal {factor} more damage
+
+### Possible Unique Stats
+
+* Overswing
+* Wide swings (Multiplies the attack range with {2 to 3}. Cannot hit enemies at the weapon's original attack range)
+
 ### TODO
 Redesign talent tree to tie it to crafting. Nodes like adds [x]weight to the strike range craft chance. Or unlock higher tiers of the craft. Or increase the chance to hit higher tier crafts of a certain craft. "Essence of Balanced Might" can be used to attempt to add a unique effect to the unique effect slot of an item. These can contain special passives like "Overswing".
