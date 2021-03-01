@@ -26,7 +26,8 @@
 * Ranged Weapons Critical Strike Chance
 * Ranged Weapons Critical Strike Damage Multiplier
 * Ranged Weapons Physical Damage Multiplier
-* Ranged Weapons Attack Speed Multiplier
+* Ranged Weapons Draw Speed Multiplier
+* Ranged Weapons Reload Speed Multiplier
 * Ranged Weapons Physical Damage (e.g. 100 - 150)
 * Additional Ranged Weapons Range
 * Ranged Weapons Damage Stability (from 0% to 100%) 
