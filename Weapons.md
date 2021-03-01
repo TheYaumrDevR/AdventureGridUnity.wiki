@@ -36,6 +36,11 @@ Critical strikes with this weapon can apply a hooked debuff. With {duration}seco
 * Hits with this weapon are lucky regarding critical strikes
 * Using at least two abilities in succession while not moving in between will grant a buff which will cause the next critical strike to deal {factor} more damage
 
+### Possible Unique Stats
+
+* Overswing
+* Wide swings (Multiplies the attack range with {2 to 3}. Cannot hit enemies at the weapon's original attack range)
+
 ## Maces
 
 ### Possible Dynamic Stats
@@ -56,6 +61,14 @@ Critical strikes with this weapon have a {percentage}% chance to ignore {percent
 
 * Overswing
 * Wide swings (Multiplies the attack range with {2 to 3}. Cannot hit enemies at the weapon's original attack range)
+
+## Bows
+
+Bows are drawing weapons. Meaning a shot must be drawn up and once drawn it can be fired. The time it takes to draw a shot up is affected by drawing speed.
+
+## Crossbows
+
+Crossbows are reloading weapons. Meaning a shot must first be loaded in. When it is loaded it stays loaded and can be shot instantly at any future time. Then the weapon must be reloaded. The time it takes to reload is affected by reloading speed.
 
 ### TODO
 Redesign talent tree to tie it to crafting. Nodes like adds [x]weight to the strike range craft chance. Or unlock higher tiers of the craft. Or increase the chance to hit higher tier crafts of a certain craft. "Essence of Balanced Might" can be used to attempt to add a unique effect to the unique effect slot of an item. These can contain special passives like "Overswing".
