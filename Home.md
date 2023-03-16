@@ -5,3 +5,4 @@ Welcome to the Adventure Grid wiki!
 * [Character Stats](https://github.com/TheYaumrDevR/AdventureGridUnity/wiki/Character-Stats)
 * [List of abilities](https://github.com/TheYaumrDevR/AdventureGridUnity/wiki/List-of-abilities)
 * [Allocatable Passives](https://github.com/TheYaumrDevR/AdventureGridUnity/wiki/Allocatable-Passives)
+* [Equipment Rarities](https://github.com/TheYaumrDevR/AdventureGridUnity/wiki/Equipment-Rarities)
