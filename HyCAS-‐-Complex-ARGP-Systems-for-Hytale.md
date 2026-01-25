@@ -13,10 +13,10 @@
 
 * Inc global crit chance
 * Inc global critical dam multiplier
-* + global accuracy
+* +global accuracy
 * inc movement speed
-* + max life
-* + max mana
+* +max life
+* +max mana
 * inc weapon attack speed
-* + to melee phys weapon dam (local mod)
-* + to bow phys weapon dam (local mod)
+* +to melee phys weapon dam (local mod)
+* +to bow phys weapon dam (local mod)
