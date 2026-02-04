@@ -1,3 +1,11 @@
+# Premise
+
+The gameplay consists of three pillars.
+
+* Battle
+* Farming (Crops and Animals)
+* Getting Blocks and Building
+
 # Additional Player Stats
 
 * Critical Hit Chance (for melee, ranged attacks, spells)
