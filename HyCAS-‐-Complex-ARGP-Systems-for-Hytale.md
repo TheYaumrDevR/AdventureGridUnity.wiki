@@ -4,7 +4,10 @@ The gameplay consists of three pillars.
 
 * Battle
 * Farming (Crops and Animals)
-* Getting Blocks and Building
+* Acquiring Blocks and Building
+
+The battle pillar consists of hostile mobs (white, blue, yellow, unique) and bosses which the player can defeat using weapons and abilities.
+Once defeated the mobs can drop item moulds which can be used at crafting benches to craft battle related items, such as weapons, armor, jewelry, items for enhancing equipment, battle related potions, etc.
 
 # Additional Player Stats
 
