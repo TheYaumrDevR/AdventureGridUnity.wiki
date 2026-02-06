@@ -13,16 +13,15 @@ The pillar Mining, Acquiring Blocks and Building consists of finding ores in the
 
 Finally the farming pillar allows players to farm crops and animal produce to sell for gold. The gold can be used to acquire higher grade farming equipment, better seeds, workbenches, special block enchantments, or unlock sealed biomes and maps in the lategame system.
 
-# Additional Player Stats
+# Global Stats from Talents
 
-* Critical Hit Chance (for melee, ranged attacks, spells)
-* Critical Hit Damage Multiplies (for melee, ranged attacks, spells)
-* Accuracy Rating (Melee Attacks can miss)
-* Movement Speed
-* Increased Item Quantity
-* Regen x life per second
-* Regen x mana per second
-* Regen x stamina per second
+* + Str
+* + Dex
+* + Int
+* + Armor
+* + Life
+* Inc Life
+* + Life Regen % per Second
 
 # Randomized Equipment Affixes
 
