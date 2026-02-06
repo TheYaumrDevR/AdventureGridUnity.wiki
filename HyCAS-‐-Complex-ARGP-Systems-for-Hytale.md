@@ -15,13 +15,13 @@ Finally the farming pillar allows players to farm crops and animal produce to se
 
 # Global Stats from Talents
 
-* + Str
-* + Dex
-* + Int
-* + Armor
-* + Life
+* \+ Str
+* \+ Dex
+* \+ Int
+* \+ Armor
+* \+ Life
 * Inc Life
-* + Life Regen % per Second
+* \+ Life Regen % per Second
 
 # Randomized Equipment Affixes
 
